@@ -1,7 +1,7 @@
 {
   "format": "hbr-game-select-references",
   "version": 1,
-  "retrieved_at": "2026-11-13T02:31:56.568638+00:00",
+  "retrieved_at": "2026-11-27T02:30:23.045084+00:00",
   "catalog_url": "https://master.hbr.quest/v1/styles.json",
   "source_site": "https://hbr.style/",
   "entries": [
@@ -1624,6 +1624,21 @@
       "width": 356,
       "height": 144,
       "sha256": "4d95ced115bd0a867a85df58e99cf7cfb7027d9a80f4016e529bd0d9785a580b"
+    },
+    {
+      "source_id": 1004208,
+      "source_label": "MTsukishiro08",
+      "source_name": "神獣異聞譚・剛武の獅子",
+      "character": "月城 最中 — Monaka Tsukishiro — もなにゃん Monanyan",
+      "character_label": "MTsukishiro",
+      "team": "30G",
+      "tier": "SSR",
+      "file": "cards/MTsukishiroAun_R3_Select.webp",
+      "url": "https://cdn.hbr.quest/webp/jp/card/MTsukishiroAun_R3_Select.webp",
+      "page_url": "https://hbr.quest/styles/mtsukishiro08",
+      "width": 356,
+      "height": 144,
+      "sha256": "ba68766121a1fd4a6a139feb3c458f91cccd29027319c05d8246b1fce89e3fa6"
     },
     {
       "source_id": 1004303,

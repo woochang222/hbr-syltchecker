@@ -1601,5 +1601,12 @@
     "expectedImageUrl": "/images/styles/tenne_miko_fieldwork_res.webp",
     "sourceUrl": "https://game8.jp/heavenburnsred/841820",
     "imageStatus": "verified"
+  },
+  "tsukishiro_monaka_divine_beast_res": {
+    "expectedUnit": "30G",
+    "expectedElements": ["화", "광"],
+    "expectedImageUrl": "/images/styles/tsukishiro_monaka_divine_beast_res.webp",
+    "sourceUrl": "https://game8.jp/heavenburnsred/846800",
+    "imageStatus": "verified"
   }
 }

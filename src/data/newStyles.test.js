@@ -97,9 +97,25 @@ describe('new resonance styles', () => {
       .map(style => style.id)
 
     assert.deepEqual(latestStyleIds, [
-      'sakuraba_seira_blooming_photograph_res',
-      'tenne_miko_fieldwork_res'
+      'tsukishiro_monaka_divine_beast_res'
     ])
+  })
+
+  it('adds limited Monaka divine beast resonance with both fire and light elements and reviewed source ID', () => {
+    const style = styleMap.get('tsukishiro_monaka_divine_beast_res')
+    assert.equal(style?.character_name, '츠키시로 모나카')
+    assert.equal(style?.style_name, '신수이문담 강맹의 사자 (레조넌스)')
+    assert.equal(style?.unit, '30G')
+    assert.equal(style?.element, '화')
+    assert.deepEqual(style?.elements, ['화', '광'])
+    assert.equal(style?.isLimited, true)
+    assert.equal(style?.isResonance, true)
+    assert.equal(style?.isLatest, true)
+    assertSquareStyleImage(style)
+    assert.equal(sourceIdByStyleId[style.id], 1004208)
+    const source = sourceManifest.entries.find(entry => entry.source_id === 1004208)
+    assert.equal(source?.character_label, 'MTsukishiro')
+    assert.equal(source?.file, 'cards/MTsukishiroAun_R3_Select.webp')
   })
 
   it('adds Karen midnight soul harvest with the reviewed dark resonance game card mapping', () => {
